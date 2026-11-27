@@ -4,7 +4,7 @@ import test from 'node:test';
 
 const data = JSON.parse(await readFile(new URL('../data/records.json', import.meta.url), 'utf8'));
 
-test("共享流量包与线路派发的引用关系", () => {
+test("双卡设备、故障轮次与原开通用量的关联", () => {
   for (const [collection, rows] of Object.entries(data)) {
     const ids = rows.map((row) => row.id);
     assert.ok(ids.every((id) => typeof id === 'string' && id.length > 0), collection);
@@ -25,6 +25,26 @@ test("共享流量包与线路派发的引用关系", () => {
     "usage",
     "pool",
     "pools"
+  ],
+  [
+    "allocations",
+    "outage",
+    "outages"
+  ],
+  [
+    "allocations",
+    "device",
+    "devices"
+  ],
+  [
+    "allocations",
+    "pool",
+    "pools"
+  ],
+  [
+    "outageReplies",
+    "outage",
+    "outages"
   ]
 ]) {
     const ids = new Set(data[related].map((row) => row.id));

@@ -93,5 +93,45 @@
       "rev": 2,
       "mb": 505
     }
+  ],
+  "allocations": [
+    {
+      "id": "amount-a1",
+      "outage": "drop-k1",
+      "device": "pos-k",
+      "pool": "carrier-a",
+      "mb": 400,
+      "activation": "start-a1"
+    },
+    {
+      "id": "amount-a2",
+      "outage": "drop-q1",
+      "device": "locker-q",
+      "pool": "carrier-a",
+      "mb": 425,
+      "activation": "start-a2"
+    },
+    {
+      "id": "amount-b1",
+      "outage": "drop-k1",
+      "device": "pos-k",
+      "pool": "carrier-b",
+      "mb": 420,
+      "activation": "start-b1"
+    }
+  ],
+  "outageReplies": [
+    {
+      "id": "restored-k1",
+      "outage": "drop-k1",
+      "kind": "restored",
+      "at": "2027-03-01T00:18:00Z"
+    },
+    {
+      "id": "down-k2",
+      "outage": "drop-k2",
+      "kind": "interrupted",
+      "at": "2027-03-01T00:20:00Z"
+    }
   ]
 }
