@@ -1,0 +1,97 @@
+{
+  "pools": [
+    {
+      "id": "carrier-a",
+      "reservedMb": {
+        "east": 300
+      },
+      "totalMb": 900
+    },
+    {
+      "id": "carrier-b",
+      "reservedMb": {
+        "west": 200
+      },
+      "totalMb": 700
+    }
+  ],
+  "stores": [
+    {
+      "id": "store-k",
+      "region": "east"
+    },
+    {
+      "id": "store-q",
+      "region": "east"
+    },
+    {
+      "id": "store-t",
+      "region": "west"
+    }
+  ],
+  "devices": [
+    {
+      "id": "pos-k",
+      "store": "store-k",
+      "critical": true,
+      "minimumMb": 400,
+      "cards": {
+        "carrier-a": "ic-50",
+        "carrier-b": "ic-51"
+      }
+    },
+    {
+      "id": "locker-q",
+      "store": "store-q",
+      "critical": true,
+      "minimumMb": 400,
+      "cards": {
+        "carrier-a": "ic-72"
+      }
+    },
+    {
+      "id": "sign-t",
+      "store": "store-t",
+      "critical": false,
+      "minimumMb": 450,
+      "cards": {
+        "carrier-b": "ic-90"
+      }
+    }
+  ],
+  "outages": [
+    {
+      "id": "drop-k1",
+      "store": "store-k",
+      "begin": "2027-02-28T23:55:00Z"
+    },
+    {
+      "id": "drop-k2",
+      "store": "store-k",
+      "begin": "2027-03-01T00:20:00Z"
+    },
+    {
+      "id": "drop-q1",
+      "store": "store-q",
+      "begin": "2027-02-28T23:57:00Z"
+    }
+  ],
+  "usage": [
+    {
+      "id": "u55-r1",
+      "activation": "start-a1",
+      "pool": "carrier-a",
+      "source": "u55",
+      "rev": 1,
+      "mb": 110
+    },
+    {
+      "id": "u55-r2",
+      "activation": "start-a1",
+      "pool": "carrier-a",
+      "source": "u55",
+      "rev": 2,
+      "mb": 505
+    }
+  ]
+}

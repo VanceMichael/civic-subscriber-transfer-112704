@@ -1,0 +1,62 @@
+{
+  "routes": [
+    {
+      "method": "PUT",
+      "path": "/activation/start-a1",
+      "replies": [
+        {
+          "drop": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/activation/start-a1",
+      "replies": [
+        {
+          "status": 200,
+          "body": {
+            "id": "start-a1",
+            "state": "accepted"
+          }
+        },
+        {
+          "status": 200,
+          "body": {
+            "id": "start-a1",
+            "state": "applied",
+            "effectiveAt": "2027-03-01T00:03:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/activation/stop-a1",
+      "replies": [
+        {
+          "status": 200,
+          "body": {
+            "id": "stop-a1",
+            "state": "applied",
+            "effectiveAt": "2027-03-01T00:21:00Z"
+          }
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event": "net-stop",
+      "id": "stop-a1",
+      "state": "applied",
+      "effectiveAt": "2027-03-01T00:21:00Z"
+    },
+    {
+      "event": "net-start",
+      "id": "start-a1",
+      "state": "applied",
+      "effectiveAt": "2027-03-01T00:03:00Z"
+    }
+  ]
+}
