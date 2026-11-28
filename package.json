@@ -8,6 +8,7 @@
   },
   "scripts": {
     "test": "node --test",
-    "partner": "node integration/partner.mjs"
+    "partner": "node integration/partner.mjs",
+    "start": "node src/main.mjs"
   }
 }
